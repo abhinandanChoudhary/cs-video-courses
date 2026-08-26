@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A calm, beginner-first roadmap for learning Python, C, Git, GitHub, SQL, AI/ML, Rust, Go, and more with high-quality free resources."
+    />
+    <title>Pathway — a beginner programming roadmap</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="page-glow glow-one" aria-hidden="true"></div>
+    <div class="page-glow glow-two" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Pathway home">
+        <span class="brand-mark" aria-hidden="true">
+          <i></i><i></i><i></i>
+        </span>
+        <span>pathway</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#roadmap">Roadmap</a>
+        <a href="#credentials">Certificates</a>
+        <a href="#library">Resources</a>
+        <a href="#notes">Notes</a>
+      </nav>
+      <a class="nav-action" href="#roadmap">Start here <span aria-hidden="true">↘</span></a>
+    </header>
+
+    <main id="main-content">
+      <section class="hero section-shell" id="top">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> BEGINNER ROADMAP · 0 → BUILD</p>
+          <h1>You do not need to learn <em>everything.</em><br />You need a direction.</h1>
+          <p class="hero-text">
+            Begin with Python, learn how to save your work with Git and GitHub, then use C and
+            SQL to understand how real software works. Choose a specialist path only after the
+            foundations feel familiar.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#roadmap">See your first 6 months <span aria-hidden="true">→</span></a>
+            <a class="text-link" href="#library">Browse free resources <span aria-hidden="true">↓</span></a>
+          </div>
+          <ul class="trust-list" aria-label="Roadmap principles">
+            <li><span aria-hidden="true">01</span> One main language at a time</li>
+            <li><span aria-hidden="true">02</span> Courses with real practice</li>
+            <li><span aria-hidden="true">03</span> Honest certificate labels</li>
+          </ul>
+        </div>
+
+        <div class="route-card" aria-label="Recommended learning order">
+          <div class="route-card-top">
+            <span>YOUR FOUNDATION PATH</span>
+            <span class="route-status"><i></i> beginner-safe</span>
+          </div>
+          <div class="route-path">
+            <div class="route-node active">
+              <span class="node-number">01</span>
+              <div><strong>Python</strong><small>learn to think in code</small></div>
+              <b>10 wk</b>
+            </div>
+            <div class="route-line" aria-hidden="true"></div>
+            <div class="route-node">
+              <span class="node-number">02</span>
+              <div><strong>Git + GitHub</strong><small>save every project</small></div>
+              <b>1 wk</b>
+            </div>
+            <div class="route-line" aria-hidden="true"></div>
+            <div class="route-node">
+              <span class="node-number">03</span>
+              <div><strong>C + CS</strong><small>see under the hood</small></div>
+              <b>12 wk</b>
+            </div>
+            <div class="route-line" aria-hidden="true"></div>
+            <div class="route-node">
+              <span class="node-number">04</span>
+              <div><strong>SQL</strong><small>store useful data</small></div>
+              <b>4 wk</b>
+            </div>
+            <div class="route-line dotted" aria-hidden="true"></div>
+            <div class="route-node choose">
+              <span class="node-number">05</span>
+              <div><strong>Choose a path</strong><small>web · AI · systems · apps</small></div>
+              <b>?</b>
+            </div>
+          </div>
+          <div class="route-card-bottom">
+            <span>small projects &gt; passive watching</span>
+            <span aria-hidden="true">✦</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="signal-bar section-shell" aria-label="Roadmap summary">
+        <div><strong>6 months</strong><span>to build your foundation</span></div>
+        <div><strong>7</strong><span>trusted free-certificate routes</span></div>
+        <div><strong>1</strong><span>language to focus on now</span></div>
+        <div><strong>∞</strong><span>things you can build later</span></div>
+      </section>
+
+      <section class="roadmap-section section-shell" id="roadmap">
+        <div class="section-intro split-intro">
+          <div>
+            <p class="eyebrow"><span></span> THE DEFAULT ROUTE</p>
+            <h2>A calm plan for your<br /><em>first 6 months.</em></h2>
+          </div>
+          <div class="intro-note">
+            <span class="note-icon" aria-hidden="true">!</span>
+            <p>
+              Do not start Python, C, Rust, and Go together. Finish a stage, make something
+              small, then unlock the next one.
+            </p>
+          </div>
+        </div>
+
+        <div class="progress-summary" aria-live="polite">
+          <div class="progress-copy"><span id="progress-count">0</span> of 6 foundation steps checked off</div>
+          <div class="progress-track" aria-hidden="true"><span id="progress-fill"></span></div>
+          <span class="saved-message" id="saved-message"></span>
+        </div>
+
+        <ol class="roadmap-list">
+          <li class="roadmap-step warm">
+            <label class="step-check" aria-label="Mark setup stage complete">
+              <input type="checkbox" data-step="setup" />
+              <span></span>
+            </label>
+            <div class="step-index">00</div>
+            <div class="step-main">
+              <p class="step-overline">WEEK 0 · SETUP</p>
+              <h3>Make your learning desk</h3>
+              <p>Install VS Code, Python, and Git. Create a GitHub account and a folder named <code>learning</code>.</p>
+              <div class="step-tags"><span>VS Code</span><span>Terminal basics</span><span>GitHub account</span></div>
+            </div>
+            <div class="step-output"><span>MAKE</span><strong>Your first <code>hello.py</code></strong></div>
+          </li>
+          <li class="roadmap-step blue">
+            <label class="step-check" aria-label="Mark Python stage complete">
+              <input type="checkbox" data-step="python" />
+              <span></span>
+            </label>
+            <div class="step-index">01</div>
+            <div class="step-main">
+              <p class="step-overline">WEEKS 1–10 · PYTHON</p>
+              <h3>Learn to make programs think</h3>
+              <p>Variables, choices, loops, functions, files, tests, and tiny programs. Write code every study session.</p>
+              <div class="step-tags"><span>CS50P</span><span>3 mini projects</span><span>Problem solving</span></div>
+            </div>
+            <div class="step-output"><span>MAKE</span><strong>Quiz, calculator, and to-do app</strong></div>
+          </li>
+          <li class="roadmap-step lilac">
+            <label class="step-check" aria-label="Mark Git and GitHub stage complete">
+              <input type="checkbox" data-step="git" />
+              <span></span>
+            </label>
+            <div class="step-index">02</div>
+            <div class="step-main">
+              <p class="step-overline">WEEK 4+ · GIT &amp; GITHUB</p>
+              <h3>Keep proof of every project</h3>
+              <p>Make a repository, commit working checkpoints, and push them online. Start this while learning Python.</p>
+              <div class="step-tags"><span>GitHub Skills</span><span>README files</span><span>Commit habit</span></div>
+            </div>
+            <div class="step-output"><span>MAKE</span><strong>A public project portfolio</strong></div>
+          </li>
+          <li class="roadmap-step green">
+            <label class="step-check" aria-label="Mark C stage complete">
+              <input type="checkbox" data-step="c" />
+              <span></span>
+            </label>
+            <div class="step-index">03</div>
+            <div class="step-main">
+              <p class="step-overline">WEEKS 11–22 · C + CS</p>
+              <h3>Understand what is under Python</h3>
+              <p>Compilers, memory, arrays, pointers, algorithms, and debugging. It is harder—and that is normal.</p>
+              <div class="step-tags"><span>CS50x</span><span>Memory</span><span>Algorithms</span></div>
+            </div>
+            <div class="step-output"><span>MAKE</span><strong>A command-line C program</strong></div>
+          </li>
+          <li class="roadmap-step yellow">
+            <label class="step-check" aria-label="Mark SQL stage complete">
+              <input type="checkbox" data-step="sql" />
+              <span></span>
+            </label>
+            <div class="step-index">04</div>
+            <div class="step-main">
+              <p class="step-overline">WEEKS 23–26 · SQL</p>
+              <h3>Learn where applications keep data</h3>
+              <p>Tables, relationships, queries, joins, and data design. SQL is useful for almost every programming path.</p>
+              <div class="step-tags"><span>CS50 SQL</span><span>SQLite</span><span>Data modeling</span></div>
+            </div>
+            <div class="step-output"><span>MAKE</span><strong>A tiny project with a database</strong></div>
+          </li>
+          <li class="roadmap-step coral">
+            <label class="step-check" aria-label="Mark specialisation stage complete">
+              <input type="checkbox" data-step="choose" />
+              <span></span>
+            </label>
+            <div class="step-index">05</div>
+            <div class="step-main">
+              <p class="step-overline">AFTER YOUR BASE · CHOOSE</p>
+              <h3>Follow one interesting branch</h3>
+              <p>Web, AI/ML, systems, mobile, or game development. Your first choice is not permanent; it is simply your next project.</p>
+              <div class="step-tags"><span>Rust</span><span>Go</span><span>JavaScript</span><span>AI/ML</span></div>
+            </div>
+            <div class="step-output"><span>MAKE</span><strong>One project you can show</strong></div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="credential-section" id="credentials">
+        <div class="section-shell credential-layout">
+          <div class="credential-copy">
+            <p class="eyebrow light"><span></span> CERTIFICATE TRUTH</p>
+            <h2>Free can be real.<br />It is not the same as a degree.</h2>
+            <p>
+              These are genuine completion certificates from their providers. They are useful evidence of effort,
+              especially beside your projects—but they are not university degrees or a job guarantee.
+            </p>
+            <a href="#library" class="button button-light">Find certificate routes <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="credential-grid">
+            <article>
+              <span class="credential-mark harvard">H</span>
+              <div><strong>CS50 courses</strong><small>Free CS50 completion certificates</small></div>
+            </article>
+            <article>
+              <span class="credential-mark fcc">&lt;/&gt;</span>
+              <div><strong>freeCodeCamp</strong><small>Free certifications after projects</small></div>
+            </article>
+            <article>
+              <span class="credential-mark kaggle">K</span>
+              <div><strong>Kaggle Learn</strong><small>Free course completion certificates</small></div>
+            </article>
+            <aside>
+              <strong>Always check the provider page first.</strong>
+              <p>Rules and certificate availability can change. “Audit free” on many platforms does <em>not</em> include a certificate.</p>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="path-section section-shell" id="paths">
+        <div class="section-intro">
+          <p class="eyebrow"><span></span> AFTER THE FOUNDATION</p>
+          <h2>Pick a route by what you<br /><em>want to build.</em></h2>
+          <p class="section-lede">You can switch later. For now, pick the route that makes you excited to finish a project.</p>
+        </div>
+        <div class="path-grid">
+          <article class="path-card web-card">
+            <div class="path-card-top"><span class="path-icon">⌘</span><span class="path-number">PATH 01</span></div>
+            <h3>Web builder</h3>
+            <p>Make websites and useful apps that live in a browser.</p>
+            <ol><li>HTML + CSS</li><li>JavaScript</li><li>TypeScript + React</li><li>Python backend + SQL</li></ol>
+            <button class="path-filter" type="button" data-filter-target="web">Browse web resources <span aria-hidden="true">→</span></button>
+          </article>
+          <article class="path-card data-card">
+            <div class="path-card-top"><span class="path-icon">✦</span><span class="path-number">PATH 02</span></div>
+            <h3>Data &amp; AI explorer</h3>
+            <p>Use Python, data, and math to make models and smart tools.</p>
+            <ol><li>Python + SQL</li><li>Statistics + linear algebra</li><li>pandas + data projects</li><li>Machine learning</li></ol>
+            <button class="path-filter" type="button" data-filter-target="ai">Browse AI/ML resources <span aria-hidden="true">→</span></button>
+          </article>
+          <article class="path-card systems-card">
+            <div class="path-card-top"><span class="path-icon">↯</span><span class="path-number">PATH 03</span></div>
+            <h3>Systems builder</h3>
+            <p>Build fast, dependable programs closer to the computer.</p>
+            <ol><li>C + memory</li><li>Rust or Go</li><li>Operating systems</li><li>Networking + services</li></ol>
+            <button class="path-filter" type="button" data-filter-target="systems">Browse systems resources <span aria-hidden="true">→</span></button>
+          </article>
+          <article class="path-card app-card">
+            <div class="path-card-top"><span class="path-icon">◫</span><span class="path-number">PATH 04</span></div>
+            <h3>App maker</h3>
+            <p>Choose a platform and build tools people can use every day.</p>
+            <ol><li>JavaScript or Java</li><li>C# for games / .NET</li><li>Kotlin for Android</li><li>Projects + portfolio</li></ol>
+            <button class="path-filter" type="button" data-filter-target="languages">Browse language resources <span aria-hidden="true">→</span></button>
+          </article>
+        </div>
+      </section>
+
+      <section class="library-section section-shell" id="library">
+        <div class="section-intro library-intro">
+          <div>
+            <p class="eyebrow"><span></span> CURATED RESOURCE LIBRARY</p>
+            <h2>Good courses. Clear labels.<br /><em>No endless scrolling.</em></h2>
+          </div>
+          <p class="library-source">
+            Built from the university course links in this repository, plus a few official beginner resources.
+            The full reference list is excellent for going deeper later.
+          </p>
+        </div>
+
+        <div class="library-tools">
+          <label class="search-box" for="course-search">
+            <span aria-hidden="true">⌕</span>
+            <input id="course-search" type="search" placeholder="Search Python, Rust, SQL, AI…" autocomplete="off" />
+          </label>
+          <div class="filter-row" role="group" aria-label="Filter learning resources">
+            <button class="filter-button is-active" type="button" data-filter="all">All</button>
+            <button class="filter-button" type="button" data-filter="start">Start here</button>
+            <button class="filter-button" type="button" data-filter="certificate">Free certificate</button>
+            <button class="filter-button" type="button" data-filter="python">Python</button>
+            <button class="filter-button" type="button" data-filter="c">C</button>
+            <button class="filter-button" type="button" data-filter="git">Git + GitHub</button>
+            <button class="filter-button" type="button" data-filter="sql">SQL</button>
+            <button class="filter-button" type="button" data-filter="ai">AI / ML</button>
+            <button class="filter-button" type="button" data-filter="systems">Rust + Go</button>
+            <button class="filter-button" type="button" data-filter="web">Web</button>
+            <button class="filter-button" type="button" data-filter="languages">More languages</button>
+          </div>
+        </div>
+
+        <div class="results-meta"><span id="result-count">0</span> hand-picked resources <span class="result-divider">·</span> <span>Open a course in a new tab</span></div>
+        <div class="course-grid" id="course-grid" aria-live="polite"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span aria-hidden="true">⌕</span>
+          <h3>No matching resource yet</h3>
+          <p>Try a broader word such as “Python”, “AI”, or “web”.</p>
+          <button type="button" class="text-button" id="clear-search">Clear search</button>
+        </div>
+      </section>
+
+      <section class="notes-section section-shell" id="notes">
+        <div class="section-intro split-intro">
+          <div>
+            <p class="eyebrow"><span></span> NOTES FOR FUTURE YOU</p>
+            <h2>The habits that make<br /><em>courses actually work.</em></h2>
+          </div>
+          <p class="section-lede">The course is the map. Your practice, notes, and projects are the journey.</p>
+        </div>
+        <div class="note-grid">
+          <article class="note-card sticky-yellow">
+            <span class="note-card-number">01</span>
+            <h3>Use the 20 / 40 / 10 loop</h3>
+            <p><strong>20 min</strong> learn one idea · <strong>40 min</strong> type and change code yourself · <strong>10 min</strong> write what confused you.</p>
+          </article>
+          <article class="note-card sticky-blue">
+            <span class="note-card-number">02</span>
+            <h3>Make a commit when something works</h3>
+            <p>Use messages like <code>Add number guessing game</code>, not <code>updates</code>. Your GitHub history becomes your learning diary.</p>
+          </article>
+          <article class="note-card sticky-coral">
+            <span class="note-card-number">03</span>
+            <h3>Build before the next tutorial</h3>
+            <p>After every section, change the example or make a mini-project. If you only watch, your brain mistakes recognition for skill.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="faq-section section-shell">
+        <div class="faq-heading">
+          <p class="eyebrow"><span></span> QUICK ANSWERS</p>
+          <h2>Questions beginners<br /><em>should ask.</em></h2>
+        </div>
+        <div class="faq-list">
+          <details open>
+            <summary>Should I learn Python and C at the same time?<span aria-hidden="true">+</span></summary>
+            <p>No. Learn Python first, make a few small projects, then begin C. You will understand C much better after you already know programming ideas.</p>
+          </details>
+          <details>
+            <summary>Are free certificates “valid”?<span aria-hidden="true">+</span></summary>
+            <p>They are valid proof that the provider issued a completion credential. They are not accredited degrees. Pair them with GitHub projects and clear explanations of what you built.</p>
+          </details>
+          <details>
+            <summary>Can I begin AI or machine learning now?<span aria-hidden="true">+</span></summary>
+            <p>Start with Python first. Before ML, learn basic SQL, statistics, and small data projects. Then courses like Kaggle Learn and CS50 AI will be much more useful.</p>
+          </details>
+          <details>
+            <summary>How many hours should I study each week?<span aria-hidden="true">+</span></summary>
+            <p>Start with 5–7 focused hours per week. A small, repeatable habit beats a huge plan that you cannot keep. Write code during every session.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="closing-section section-shell">
+        <div>
+          <p class="eyebrow"><span></span> YOUR NEXT SMALL STEP</p>
+          <h2>Open <em>CS50P.</em><br />Make one file.<br />Commit it.</h2>
+        </div>
+        <a class="button button-primary large-button" href="https://cs50.harvard.edu/python/" target="_blank" rel="noopener noreferrer">Start Python for free <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer section-shell">
+      <div class="footer-brand"><span class="brand-mark small" aria-hidden="true"><i></i><i></i><i></i></span> pathway</div>
+      <p>Made as a beginner-friendly guide from the <a href="https://github.com/abhinandanChoudhary/cs-video-courses" target="_blank" rel="noopener noreferrer">cs-video-courses</a> reference repository.</p>
+      <p class="footer-small">Course availability and certificate rules can change—always check the provider page.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
